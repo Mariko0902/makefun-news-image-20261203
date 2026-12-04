@@ -1,0 +1,323 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <style>
+    text { font-family: Inter, sans-serif; fill: #141414; }
+    .bold { font-weight: 700; }
+    .cream { fill: #f7f3ea; }
+    .red { fill: #b3231b; }
+    .blue { fill: #1d4e89; }
+    .teal { fill: #2e6f6a; }
+    .tiny { font-size: 8px; font-weight: 700; letter-spacing: .55px; }
+    .compact { font-size: 10px; }
+    .outline { fill: #fffdf7; stroke: #141414; stroke-width: .8; }
+  </style>
+  <rect width="1024" height="1024" fill="#f7f3ea"/>
+
+  <rect x="24" y="8" width="976" height="32" fill="#141414"/>
+  <text x="36" y="29" class="cream bold" font-size="15">THE WORLD IN ONE DAY · 3 DEC 00:00–23:59 UTC</text>
+  <text x="988" y="28" class="cream bold" font-size="9.5" text-anchor="end">38 DATED STORIES · 10 REGIONS · 13 FIELDS · THURSDAY 3 DECEMBER 2026</text>
+  <text x="24" y="91" class="bold" font-size="50">Thursday 3 December 2026</text>
+  <text x="24" y="112" class="red bold" font-size="14">Kyiv mall hit as strikes widen · Huang admits chips smuggled · Strongest El Niño on record</text>
+
+  <g>
+    <rect x="24" y="121" width="158" height="51" fill="#e8e1d3"/>
+    <rect x="186" y="121" width="158" height="51" fill="#e8e1d3"/>
+    <rect x="348" y="121" width="158" height="51" fill="#e8e1d3"/>
+    <rect x="510" y="121" width="158" height="51" fill="#e8e1d3"/>
+    <rect x="672" y="121" width="158" height="51" fill="#e8e1d3"/>
+    <rect x="834" y="121" width="166" height="51" fill="#e8e1d3"/>
+    <text x="103" y="147" class="red bold" font-size="25" text-anchor="middle">33</text>
+    <text x="265" y="147" class="blue bold" font-size="25" text-anchor="middle">163</text>
+    <text x="427" y="147" class="red bold" font-size="21" text-anchor="middle">3,915</text>
+    <text x="589" y="147" class="blue bold" font-size="25" text-anchor="middle">500</text>
+    <text x="751" y="147" class="red bold" font-size="25" text-anchor="middle">850</text>
+    <text x="917" y="147" class="blue bold" font-size="25" text-anchor="middle">96</text>
+    <text x="103" y="159" font-size="9.2" text-anchor="middle">civilians killed in Kyiv</text>
+    <text x="103" y="169" font-size="9.2" text-anchor="middle">in three days</text>
+    <text x="265" y="159" font-size="9.2" text-anchor="middle">vessels turned back</text>
+    <text x="265" y="169" font-size="9.2" text-anchor="middle">in Hormuz</text>
+    <text x="427" y="159" font-size="9.2" text-anchor="middle">Nepal missing</text>
+    <text x="427" y="169" font-size="9.2" text-anchor="middle">declared dead</text>
+    <text x="589" y="159" font-size="9.2" text-anchor="middle">troops for Gaza force</text>
+    <text x="589" y="169" font-size="9.2" text-anchor="middle">in 60 days</text>
+    <text x="751" y="159" font-size="9.2" text-anchor="middle">seats in expanded</text>
+    <text x="751" y="169" font-size="9.2" text-anchor="middle">India house</text>
+    <text x="917" y="159" font-size="9.2" text-anchor="middle">Warren Buffett dies</text>
+    <text x="917" y="169" font-size="9.2" text-anchor="middle">aged 96</text>
+  </g>
+
+  <rect x="24" y="176" width="976" height="20" fill="#1d4e89"/>
+  <text x="512" y="190" class="cream bold" font-size="10.2" text-anchor="middle">Europe 9 · North America 7 · Middle East 5 · East Asia 4 · Africa 4 · Latin America 4 · South Asia 2 · Southeast Asia 1 · Oceania 1 · Global 1</text>
+
+  <rect x="24" y="200" width="976" height="49" fill="#e5e9e5" stroke="#2e6f6a" stroke-width=".8"/>
+  <text x="36" y="214" class="teal bold" font-size="9.5">THE DAY IN UTC</text>
+  <text x="36" y="229" font-size="9.5"><tspan class="bold">MORNING · Kyiv:</tspan> missile hits Obolon mall</text>
+  <text x="354" y="229" font-size="9.5"><tspan class="bold">MIDDAY · Berlin:</tspan> summons Russian ambassador</text>
+  <text x="676" y="229" font-size="9.5"><tspan class="bold">AFTERNOON · Washington:</tspan> Huang faces Senate</text>
+  <text x="36" y="242" font-size="9.5"><tspan class="bold">EVENING · Riyadh:</tspan> Houthi debris hits tower</text>
+  <text x="354" y="242" font-size="9.5"><tspan class="bold">NIGHT · Geneva:</tspan> WMO confirms record El Niño</text>
+  <text x="676" y="242" font-size="9.5"><tspan class="bold">NIGHT · Omaha:</tspan> Buffett death announced</text>
+
+  <g id="lead-01">
+    <rect x="24" y="256" width="316" height="181" class="outline"/>
+    <rect x="25" y="257" width="314" height="70" fill="#d9e3e1"/>
+    <path d="M37 316V285h18v-10h18v10h15v31z" fill="#d2c8b7" stroke="#141414" stroke-width="1"/>
+    <rect x="41" y="291" width="7" height="7" fill="#1d4e89"/><rect x="55" y="291" width="7" height="7" fill="#1d4e89"/>
+    <rect x="70" y="291" width="9" height="7" fill="#1d4e89"/><rect x="43" y="305" width="9" height="8" fill="#fffdf7"/>
+    <rect x="61" y="305" width="8" height="8" fill="#fffdf7"/><rect x="76" y="305" width="8" height="8" fill="#fffdf7"/>
+    <path d="M91 276 Q139 263 186 285" fill="none" stroke="#141414" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <path d="M184 281l9 5-10 3z" fill="#b3231b"/>
+    <path d="M217 282l4 10 8-7-4 12 13 1-12 5 7 9-12-5-3 13-4-12-9 7 5-12-12-2 12-4-6-10 11 6z" fill="#b3231b"/>
+    <path d="M103 327v-18h7v-7h9v7h7v18" fill="#fffdf7" stroke="#2e6f6a" stroke-width="1"/>
+    <rect x="108" y="315" width="6" height="3" fill="#b3231b"/><rect x="109.5" y="313.5" width="3" height="6" fill="#b3231b"/>
+    <rect x="266" y="263" width="62" height="14" rx="3" fill="#1d4e89"/>
+    <text x="297" y="273" class="cream bold" font-size="7.3" text-anchor="middle">CONFIRMED</text>
+    <text x="32" y="339" class="bold" font-size="8.5">01 · KYIV · WAR</text>
+    <text x="32" y="359" class="bold" font-size="14">Missile hits Kyiv mall</text>
+    <text x="32" y="374" class="bold" font-size="14">on third day of strikes</text>
+    <text x="32" y="391" font-size="10">Obolon centre hit Thursday morning;</text>
+    <text x="32" y="403" font-size="10">at least 4 dead, 33 in three days.</text>
+    <text x="32" y="418" class="tiny">BBC / REUTERS</text>
+    <text x="32" y="431" font-size="8.3" font-style="italic">WHY IT MATTERS: Daytime strikes raise danger for residents and embassies</text>
+  </g>
+
+  <g id="lead-02">
+    <rect x="354" y="256" width="316" height="181" class="outline"/>
+    <rect x="355" y="257" width="314" height="70" fill="#dce4ef"/>
+    <rect x="370" y="277" width="57" height="42" rx="3" fill="#1d4e89" stroke="#141414" stroke-width="1"/>
+    <rect x="378" y="284" width="41" height="28" fill="#2e6f6a"/>
+    <path d="M374 273v-5m10 5v-5m10 5v-5m10 5v-5m10 5v-5m-40 50v5m10-5v5m10-5v5m10-5v5m10-5v5" stroke="#141414" stroke-width="1.3"/>
+    <text x="398" y="301" class="cream bold" font-size="7" text-anchor="middle">AI</text>
+    <path d="M452 318v-30h7v30m13 0v-30h7v30m13 0v-30h7v30m13 0v-30h7v30" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
+    <path d="M447 286h48v-5h-48zm-6 34h60v-5h-60z" fill="#d2c8b7" stroke="#141414" stroke-width="1"/>
+    <path d="M546 290l30 11-3 6-29-11z" fill="#b3231b" stroke="#141414" stroke-width="1"/>
+    <path d="M548 299l-6 14m6-14 8 11m-14-2 19 6" stroke="#141414" stroke-width="2"/>
+    <circle cx="602" cy="298" r="13" fill="#fffdf7" stroke="#2e6f6a" stroke-width="1.4"/>
+    <text x="602" y="301" class="teal bold" font-size="7" text-anchor="middle">3h</text>
+    <rect x="596" y="263" width="62" height="14" rx="3" fill="#1d4e89"/>
+    <text x="627" y="273" class="cream bold" font-size="7.3" text-anchor="middle">CONFIRMED</text>
+    <text x="362" y="339" class="bold" font-size="8.5">02 · WASHINGTON · TECH</text>
+    <text x="362" y="359" class="bold" font-size="14">Huang admits chips</text>
+    <text x="362" y="374" class="bold" font-size="14">were smuggled to China</text>
+    <text x="362" y="391" font-size="10">Nvidia chief faces Senate for 3 hours;</text>
+    <text x="362" y="403" font-size="10">denies Alice Huang is a spy.</text>
+    <text x="362" y="418" class="tiny">BBC / AP</text>
+    <text x="362" y="431" font-size="8.3" font-style="italic">WHY IT MATTERS: Chip curbs shape US-China tech rivalry</text>
+  </g>
+
+  <g id="lead-03">
+    <rect x="684" y="256" width="316" height="181" class="outline"/>
+    <rect x="685" y="257" width="314" height="70" fill="#dce8e7"/>
+    <path d="M687 307q22-18 44 0t44 0t44 0t44 0v20H687z" fill="#2e6f6a"/>
+    <path d="M689 299q20-16 40 0t40 0t40 0t40 0" fill="none" stroke="#1d4e89" stroke-width="2"/>
+    <path d="M688 315q20-16 40 0t40 0t40 0t40 0" fill="none" stroke="#fffdf7" stroke-width="1.4"/>
+    <circle cx="888" cy="279" r="15" fill="#f2bc4b" stroke="#141414" stroke-width="1"/>
+    <path d="M888 258v-5m0 52v-5m-21-21h-5m52 0h-5m-36-15-4-4m37 37-4-4m0-29 4-4m-37 37-4 4" stroke="#141414" stroke-width="1.2"/>
+    <rect x="914" y="279" width="11" height="38" rx="5" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
+    <circle cx="919.5" cy="313" r="6" fill="#b3231b"/>
+    <rect x="917" y="295" width="5" height="18" fill="#b3231b"/>
+    <path d="M946 317l14-10 11 10 12-6 13 6v10h-50z" fill="#c6a674" stroke="#141414" stroke-width="1"/>
+    <path d="M952 322l7-3m5 5 7-4m6 5 8-3" stroke="#141414" stroke-width="1"/>
+    <rect x="930" y="263" width="62" height="14" rx="3" fill="#1d4e89"/>
+    <text x="961" y="273" class="cream bold" font-size="7.3" text-anchor="middle">OFFICIAL</text>
+    <text x="692" y="339" class="bold" font-size="8.5">03 · GENEVA · CLIMATE</text>
+    <text x="692" y="359" class="bold" font-size="14">Strongest El Niño</text>
+    <text x="692" y="374" class="bold" font-size="14">on record, UN says</text>
+    <text x="692" y="391" font-size="10">WMO: peak in Dec-Jan; Nov heat</text>
+    <text x="692" y="403" font-size="10">breaks 2C mark; 49m at food risk.</text>
+    <text x="692" y="418" class="tiny">WMO / BBC</text>
+    <text x="692" y="431" font-size="8.3" font-style="italic">WHY IT MATTERS: Heat and drought threaten crops worldwide</text>
+  </g>
+
+  <g id="compact-cards">
+    <g>
+      <rect x="24" y="443" width="316" height="82" class="outline"/>
+      <rect x="29" y="454" width="56" height="56" fill="#e8e1d3"/>
+      <path d="M35 477h33l-5 12H41z" fill="#1d4e89" stroke="#141414" stroke-width="1"/>
+      <path d="M40 477l6-8h14l6 8" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
+      <path d="M42 466h15" stroke="#141414" stroke-width="1.5"/>
+      <circle cx="72" cy="470" r="4" fill="#b3231b" stroke="#141414" stroke-width=".8"/>
+      <path d="M72 464v-3m0 18v-3m-6-6h-3m18 0h-3m-10-4-2-2m12 12-2-2m0-8 2-2m-12 12-2 2" stroke="#141414" stroke-width=".8"/>
+      <text x="94" y="456" class="bold" font-size="8.3">04 · HORMUZ · WAR</text>
+      <rect x="286" y="448" width="46" height="13" rx="3" fill="#141414"/><text x="309" y="458" class="cream bold" font-size="7.3" text-anchor="middle">CLAIM</text>
+      <text x="94" y="471" class="bold" font-size="10.5">Tankers hit mines</text><text x="94" y="483" class="bold" font-size="10.5">as blockade holds</text>
+      <text x="94" y="498" class="compact">Iran reports more mine strikes;</text><text x="94" y="510" class="compact">US says 163 vessels turned back.</text>
+      <text x="94" y="521" class="tiny">REUTERS / CBS</text>
+    </g>
+    <g>
+      <rect x="354" y="443" width="316" height="82" class="outline"/>
+      <rect x="359" y="454" width="56" height="56" fill="#e8e1d3"/>
+      <rect x="371" y="467" width="29" height="31" fill="#d2c8b7" stroke="#141414" stroke-width="1"/>
+      <rect x="376" y="472" width="5" height="6" fill="#1d4e89"/><rect x="389" y="472" width="5" height="6" fill="#1d4e89"/>
+      <rect x="382" y="487" width="7" height="11" fill="#fffdf7"/>
+      <path d="M368 465q16-10 31 0" fill="none" stroke="#b3231b" stroke-width="2"/>
+      <path d="M396 462l8 3-8 3" fill="#b3231b"/>
+      <text x="424" y="456" class="bold" font-size="8.3">05 · RIYADH · WAR</text>
+      <rect x="598" y="448" width="61" height="13" rx="3" fill="#b3231b"/><text x="628.5" y="458" class="cream bold" font-size="7.1" text-anchor="middle">REPORTED</text>
+      <text x="424" y="471" class="bold" font-size="10.5">Houthi debris hits</text><text x="424" y="483" class="bold" font-size="10.5">Riyadh office tower</text>
+      <text x="424" y="498" class="compact">Missile debris injures 4 in capital;</text><text x="424" y="510" class="compact">4 Syrian officers killed at base.</text>
+      <text x="424" y="521" class="tiny">FRANCE 24 / BBC</text>
+    </g>
+    <g>
+      <rect x="684" y="443" width="316" height="82" class="outline"/>
+      <rect x="689" y="454" width="56" height="56" fill="#e8e1d3"/>
+      <rect x="702" y="466" width="29" height="30" fill="#fffdf7" stroke="#141414" stroke-width="1"/>
+      <path d="M700 465h33v7h-33z" fill="#1d4e89"/>
+      <path d="M707 478l5 5 12-12" fill="none" stroke="#2e6f6a" stroke-width="2"/>
+      <text x="716" y="506" class="red bold" font-size="10" text-anchor="middle">6</text>
+      <text x="754" y="456" class="bold" font-size="8.3">06 · JERUSALEM · POLITICS</text>
+      <rect x="920" y="448" width="62" height="13" rx="3" fill="#1d4e89"/><text x="951" y="458" class="cream bold" font-size="7.1" text-anchor="middle">CONFIRMED</text>
+      <text x="754" y="471" class="bold" font-size="10.5">Eisenkot back on track</text><text x="754" y="483" class="bold" font-size="10.5">to form government</text>
+      <text x="754" y="498" class="compact">Bennett allies break ranks, back</text><text x="754" y="510" class="compact">talks relying on Arab factions.</text>
+      <text x="754" y="521" class="tiny">REUTERS</text>
+    </g>
+    <g>
+      <rect x="24" y="527" width="316" height="82" class="outline"/>
+      <rect x="29" y="538" width="56" height="56" fill="#e8e1d3"/>
+      <path d="M41 553h31v12q0 11-15.5 19Q41 576 41 565z" fill="#1d4e89" stroke="#141414" stroke-width="1"/>
+      <path d="M52 561v8m9-8v8" stroke="#fffdf7" stroke-width="1.5"/>
+      <circle cx="56.5" cy="559" r="2" fill="#fffdf7"/>
+      <text x="56.5" y="579" class="cream bold" font-size="7.5" text-anchor="middle">500</text>
+      <text x="94" y="540" class="bold" font-size="8.3">07 · GAZA · WAR</text>
+      <rect x="270" y="532" width="62" height="13" rx="3" fill="#1d4e89"/><text x="301" y="542" class="cream bold" font-size="7.1" text-anchor="middle">OFFICIAL</text>
+      <text x="94" y="555" class="bold" font-size="10.5">500 troops to deploy</text><text x="94" y="567" class="bold" font-size="10.5">in Gaza in 60 days</text>
+      <text x="94" y="582" class="compact">Morocco, Kosovo, Albania to join;</text><text x="94" y="594" class="compact">force to oversee disarmament.</text>
+      <text x="94" y="605" class="tiny">PBS / AL JAZEERA</text>
+    </g>
+    <g>
+      <rect x="354" y="527" width="316" height="82" class="outline"/>
+      <rect x="359" y="538" width="56" height="56" fill="#e8e1d3"/>
+      <path d="M371 583v-22h7v22m3 0v-30h7v30m3 0v-38h7v38" fill="none" stroke="#1d4e89" stroke-width="3"/>
+      <path d="M369 584h29" stroke="#141414" stroke-width="1.2"/>
+      <text x="384" y="553" class="red bold" font-size="10" text-anchor="middle">96</text>
+      <text x="424" y="540" class="bold" font-size="8.3">08 · OMAHA · ECONOMY</text>
+      <rect x="598" y="532" width="62" height="13" rx="3" fill="#1d4e89"/><text x="629" y="542" class="cream bold" font-size="7.1" text-anchor="middle">CONFIRMED</text>
+      <text x="424" y="555" class="bold" font-size="10.5">Warren Buffett</text><text x="424" y="567" class="bold" font-size="10.5">dies at 96</text>
+      <text x="424" y="582" class="compact">Berkshire chief pledged 99% of</text><text x="424" y="594" class="compact">wealth, about $158bn, to charity.</text>
+      <text x="424" y="605" class="tiny">BBC / CNBC</text>
+    </g>
+    <g>
+      <rect x="684" y="527" width="316" height="82" class="outline"/>
+      <rect x="689" y="538" width="56" height="56" fill="#e8e1d3"/>
+      <path d="M699 580q4-20 13-23 11 6 15 23z" fill="#c6a674" stroke="#141414" stroke-width="1"/>
+      <path d="M702 573l6-4m2 8 7-6m-2 10 8-4" stroke="#fffdf7" stroke-width="1.5"/>
+      <path d="M728 555v-7m0 7 6 6-6 3-6-3z" fill="#fffdf7" stroke="#b3231b" stroke-width="1"/>
+      <text x="716" y="590" class="teal bold" font-size="7" text-anchor="middle">AID</text>
+      <text x="754" y="540" class="bold" font-size="8.3">09 · KATHMANDU · DISASTER</text>
+      <rect x="920" y="532" width="62" height="13" rx="3" fill="#1d4e89"/><text x="951" y="542" class="cream bold" font-size="7.1" text-anchor="middle">OFFICIAL</text>
+      <text x="754" y="555" class="bold" font-size="10.5">Nepal declares 3,915</text><text x="754" y="567" class="bold" font-size="10.5">flood missing dead</text>
+      <text x="754" y="582" class="compact">August toll passes 5,000; families</text><text x="754" y="594" class="compact">can claim certificates, aid.</text>
+      <text x="754" y="605" class="tiny">BBC / AP</text>
+    </g>
+    <g>
+      <rect x="24" y="611" width="316" height="82" class="outline"/>
+      <rect x="29" y="622" width="56" height="56" fill="#e8e1d3"/>
+      <path d="M39 663h36M43 663v-23h28v23M40 640l17-10 17 10z" fill="#fffdf7" stroke="#141414" stroke-width="1.2"/>
+      <path d="M48 644v16m9-16v16m9-16v16" stroke="#1d4e89" stroke-width="2"/>
+      <text x="94" y="624" class="bold" font-size="8.3">10 · ADDIS ABABA · POLITICS</text>
+      <rect x="270" y="616" width="62" height="13" rx="3" fill="#1d4e89"/><text x="301" y="626" class="cream bold" font-size="7.1" text-anchor="middle">CONFIRMED</text>
+      <text x="94" y="639" class="bold" font-size="10.5">Ethiopia votes for</text><text x="94" y="651" class="bold" font-size="10.5">presidential system</text>
+      <text x="94" y="666" class="compact">Parliament backs shift for 2027;</text><text x="94" y="678" class="compact">Abiy expected to become president.</text>
+      <text x="94" y="689" class="tiny">BBC / AL JAZEERA</text>
+    </g>
+    <g>
+      <rect x="354" y="611" width="316" height="82" class="outline"/>
+      <rect x="359" y="622" width="56" height="56" fill="#e8e1d3"/>
+      <rect x="371" y="635" width="28" height="26" fill="#1d4e89" stroke="#141414" stroke-width="1"/>
+      <path d="M376 640h5v5h-5zm9 0h5v5h-5zm-9 9h5v5h-5zm9 0h5v5h-5z" fill="#fffdf7"/>
+      <text x="385" y="674" class="red bold" font-size="9" text-anchor="middle">850</text>
+      <text x="424" y="624" class="bold" font-size="8.3">11 · NEW DELHI · POLITICS</text>
+      <rect x="600" y="616" width="62" height="13" rx="3" fill="#1d4e89"/><text x="631" y="626" class="cream bold" font-size="7.1" text-anchor="middle">CONFIRMED</text>
+      <text x="424" y="639" class="bold" font-size="10.5">India to expand house</text><text x="424" y="651" class="bold" font-size="10.5">from 550 to 850 seats</text>
+      <text x="424" y="666" class="compact">Upper house passes redraw bill;</text><text x="424" y="678" class="compact">now goes to state legislatures.</text>
+      <text x="424" y="689" class="tiny">BBC / AP</text>
+    </g>
+    <g>
+      <rect x="684" y="611" width="316" height="82" class="outline"/>
+      <rect x="689" y="622" width="56" height="56" fill="#e8e1d3"/>
+      <rect x="698" y="641" width="37" height="16" rx="4" fill="#1d4e89" stroke="#141414" stroke-width="1"/>
+      <rect x="703" y="636" width="8" height="7" fill="#fffdf7"/><rect x="715" y="636" width="8" height="7" fill="#fffdf7"/><rect x="727" y="636" width="5" height="7" fill="#fffdf7"/>
+      <circle cx="706" cy="659" r="3" fill="#141414"/><circle cx="728" cy="659" r="3" fill="#141414"/>
+      <path d="M699 665h24" stroke="#141414" stroke-width="1"/>
+      <path d="M702 628h25v7h-25z" fill="#b3231b"/>
+      <circle cx="705" cy="631.5" r="1.2" fill="#f2bc4b"/><circle cx="710" cy="629.5" r=".65" fill="#f2bc4b"/><circle cx="712" cy="631.5" r=".65" fill="#f2bc4b"/><circle cx="710" cy="633.5" r=".65" fill="#f2bc4b"/><circle cx="708" cy="634.5" r=".65" fill="#f2bc4b"/>
+      <text x="754" y="624" class="bold" font-size="8.3">12 · TIANJIN · DIPLOMACY</text>
+      <rect x="920" y="616" width="62" height="13" rx="3" fill="#1d4e89"/><text x="951" y="626" class="cream bold" font-size="7.1" text-anchor="middle">CONFIRMED</text>
+      <text x="754" y="639" class="bold" font-size="10.5">Kim Jong Un ends</text><text x="754" y="651" class="bold" font-size="10.5">first state visit to China</text>
+      <text x="754" y="666" class="compact">Met Xi in Beijing; Seoul says no</text><text x="754" y="678" class="compact">nuclear-state recognition given.</text>
+      <text x="754" y="689" class="tiny">YONHAP / EURONEWS</text>
+    </g>
+  </g>
+
+  <g id="where">
+    <rect x="24" y="699" width="264" height="193" fill="#fffdf7" stroke="#141414" stroke-width=".8"/>
+    <text x="36" y="716" class="bold" font-size="10">WHERE IT HAPPENED</text>
+    <rect x="35" y="724" width="242" height="140" fill="#dce8e7"/>
+    <path d="M46 751l12-10 24-4 17 8-5 9-13 3-4 11-9 5-4 15-8 9-5-9 2-13-8-7-5-11z" fill="#d2c8b7"/>
+    <path d="M98 799l10-6 11 5 5 12-5 12-8 13-8-4-2-14-7-9z" fill="#d2c8b7"/>
+    <path d="M139 753l13-8 15 3 8 8-5 6-15-2-8 8-7-5z" fill="#d2c8b7"/>
+    <path d="M163 769l15-8 19 2 11 10-5 9-16-3-7 11-10-4-11-8z" fill="#d2c8b7"/>
+    <path d="M185 793l17 1 11 9-6 9-13-1-12-8z" fill="#d2c8b7"/>
+    <path d="M211 756l20-8 22 5 13 13-4 12-17 1-8 11-17-2-7-11-15-4z" fill="#d2c8b7"/>
+    <path d="M237 814l14 3 7 11-9 11-13-5-4-12z" fill="#d2c8b7"/>
+    <g fill="#b3231b" stroke="#fffdf7" stroke-width=".7" font-size="5.2" class="bold" text-anchor="middle">
+      <circle cx="164" cy="754" r="6"/><text x="164" y="756" class="cream">01</text>
+      <circle cx="74" cy="769" r="6"/><text x="74" y="771" class="cream">02</text>
+      <circle cx="151" cy="763" r="6"/><text x="151" y="765" class="cream">03</text>
+      <circle cx="212" cy="790" r="6"/><text x="212" y="792" class="cream">04</text>
+      <circle cx="199" cy="801" r="6"/><text x="199" y="803" class="cream">05</text>
+      <circle cx="184" cy="788" r="6"/><text x="184" y="790" class="cream">06</text>
+      <circle cx="188" cy="813" r="6"/><text x="188" y="815" class="cream">07</text>
+      <circle cx="108" cy="777" r="6"/><text x="108" y="779" class="cream">08</text>
+      <circle cx="224" cy="781" r="6"/><text x="224" y="783" class="cream">09</text>
+      <circle cx="180" cy="829" r="6"/><text x="180" y="831" class="cream">10</text>
+      <circle cx="212" cy="811" r="6"/><text x="212" y="813" class="cream">11</text>
+      <circle cx="239" cy="773" r="6"/><text x="239" y="775" class="cream">12</text>
+    </g>
+    <text x="36" y="879" font-size="8.5">Approximate story locations · numbered to match cards</text>
+  </g>
+
+  <g id="also">
+    <rect x="296" y="699" width="704" height="193" fill="#e8e1d3" stroke="#141414" stroke-width=".8"/>
+    <text x="306" y="716" class="bold" font-size="10">ALSO IN THE NEWS</text>
+    <g font-size="9.6">
+      <g transform="translate(36.72 0) scale(.88 1)">
+      <text x="306" y="731"><tspan class="bold">13 · BRUSSELS [DEFENCE]</tspan> — Rubio: war may spread; Russia not serious.</text>
+      <text x="306" y="743"><tspan class="bold">14 · BERLIN [DIPLOMACY]</tspan> — Germany summons Russian envoy over embassy blast.</text>
+      <text x="306" y="755"><tspan class="bold">15 · MOSCOW [POLITICS]</tspan> — Russia summons UK, French envoys over disputed call.</text>
+      <text x="306" y="767"><tspan class="bold">16 · OSLO [POLITICS]</tspan> — Nobel Peace chair ousted; first change in 125 years.</text>
+      <text x="306" y="779"><tspan class="bold">17 · MADRID [POLITICS]</tspan> — PP-Vox talks open on Spanish government.</text>
+      <text x="306" y="791"><tspan class="bold">18 · PARIS [ENERGY]</tspan> — France plans eight new nuclear reactors.</text>
+      <text x="306" y="803"><tspan class="bold">19 · LONDON [ENERGY]</tspan> — UK bill banning new North Sea licences goes to MPs.</text>
+      <text x="306" y="815"><tspan class="bold">20 · WASHINGTON [JUSTICE]</tspan> — Supreme Court weighs state AR-15 bans.</text>
+      <text x="306" y="827"><tspan class="bold">21 · WASHINGTON [POLITICS]</tspan> — Congress sends Epstein files bill to Trump.</text>
+      <text x="306" y="839"><tspan class="bold">22 · FORT HOOD [JUSTICE]</tspan> — Hasan execution scheduled for Saturday.</text>
+      <text x="306" y="851"><tspan class="bold">23 · WASHINGTON [ECONOMY]</tspan> — US jobless claims lowest since 1969.</text>
+      <text x="306" y="863"><tspan class="bold">24 · OTTAWA [CLIMATE]</tspan> — Carney abandons Canada's 2030 climate target.</text>
+      <text x="306" y="875"><tspan class="bold">25 · BEIJING [DEFENCE]</tspan> — Pentagon: China tested weapon in orbit.</text>
+      </g>
+      <g transform="translate(79.2 0) scale(.88 1)">
+      <text x="660" y="731"><tspan class="bold">26 · BEIJING [SPORT]</tspan> — Coetze sets backstroke world record under 48 seconds.</text>
+      <text x="660" y="743"><tspan class="bold">27 · TOKYO [TECH]</tspan> — Robot solves Rubik's Cube in 0.081 seconds.</text>
+      <text x="660" y="755"><tspan class="bold">28 · WAMENA [WAR]</tspan> — Papua unrest kills 17, including 6 children.</text>
+      <text x="660" y="767"><tspan class="bold">29 · PORT MORESBY [POLITICS]</tspan> — PNG rejects Bougainville independence bid.</text>
+      <text x="660" y="779"><tspan class="bold">30 · TURKANA [ENERGY]</tspan> — Kenya starts oil output; targets 20,000 bpd.</text>
+      <text x="660" y="791"><tspan class="bold">31 · KHARTOUM [POLITICS]</tspan> — UAE withdraws from Sudan peace Quad.</text>
+      <text x="660" y="803"><tspan class="bold">32 · CARACAS [POLITICS]</tspan> — Gonzalez returns to Venezuela from exile.</text>
+      <text x="660" y="815"><tspan class="bold">33 · MONTEVIDEO [ECONOMY]</tspan> — Mercosur summit opens amid trade friction.</text>
+      <text x="660" y="827"><tspan class="bold">34 · BUENOS AIRES [ECONOMY]</tspan> — Argentina poverty up to 43.4% in Q3.</text>
+      <text x="660" y="839"><tspan class="bold">35 · PORT-AU-PRINCE [WAR]</tspan> — Haiti-Salvadoran troops retake key sites.</text>
+      <text x="660" y="851"><tspan class="bold">36 · GAZA [DISASTER]</tspan> — Floods swamp 20,000 tents; child drowns.</text>
+      <text x="660" y="863"><tspan class="bold">37 · MAURITANIA [MIGRATION]</tspan> — 100+ feared dead on Senegal migrant boat.</text>
+      <text x="660" y="875"><tspan class="bold">38 · VATICAN [SOCIETY]</tspan> — Panel: 24,000 abuse cases in religious orders.</text>
+      </g>
+    </g>
+  </g>
+
+  <rect x="24" y="898" width="976" height="62" fill="#fffdf7" stroke="#b3231b" stroke-width="2"/>
+  <text x="36" y="921" class="red bold" font-size="13">DATE CHECK — Every story happened or was first reported on 3 December 2026.</text>
+  <text x="36" y="944" font-size="10.5">Excluded: Spain election result, Gaza pilot vote (29 Nov); Fort Hood execution, Nobel ceremony (due later in Dec).</text>
+
+  <text x="512" y="979" class="bold" font-size="9.5" text-anchor="middle">HOW SURE: OFFICIAL = on record · CONFIRMED = 2+ wires · REPORTED = named outlet · CLAIM = one side's account</text>
+  <path d="M24 988H1000" stroke="#141414" stroke-width="1"/>
+  <text x="512" y="1007" class="bold" font-size="11" text-anchor="middle">Thursday, 3 December 2026 · Sources: BBC, Reuters, AP, Al Jazeera, France 24, Guardian · One day, one page.</text>
+</svg>
